@@ -12,11 +12,3 @@ It supports basic arithmetic operations as well as advanced mathematical functio
   - Decimal numbers
 - User-friendly interface
 
-## Requirements
-- **.NET SDK / Runtime** (version 6.0 or later)
-- Windows 64-bit
-
-## How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/USERNAME/CalculatorApp.git
